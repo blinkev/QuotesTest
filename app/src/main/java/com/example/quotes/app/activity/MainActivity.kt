@@ -32,6 +32,11 @@ class MainActivity : AppCompatActivity(), MainActivityChildComponentProvider {
             .provide(MainActivityModule(supportFragmentManager, R.id.content_layout))
 
         screenComponent.inject(this)
+        testMethod(true)
+    }
+
+    private fun testMethod(arg1: Boolean) {
+
     }
 
     override fun onBackPressed() {
