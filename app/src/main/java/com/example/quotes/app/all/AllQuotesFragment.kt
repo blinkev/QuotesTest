@@ -36,6 +36,11 @@ class AllQuotesFragment : BaseFragment(R.layout.fragment_all_quotes) {
         val component = (activity as AllQuotesComponentProvider).provide(AllQuotesModule(viewModel))
         component.inject(viewModel)
         component.inject(this)
+        testMethod2(1, 2)
+    }
+
+    private fun testMethod2(arg1: Int, arg2: Int) {
+
     }
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
